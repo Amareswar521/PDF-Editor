@@ -38,23 +38,51 @@
                 Everything you need to work with PDFs is just a click away.</p>
                 <button class="btn">Get Started</button>
         </section>
-                <div class="image">
-                    <img src="./Logo.jpg" alt="PDF editing tools illustration">
-                </div>
-      <section class="features" id="tools">
+        <div class="image">
+            <img src="./Logo.jpg" alt="PDF editing tools illustration">
+          </div>
+          <section class="features" id="tools">
             <div class="feature-card">
-                <h3>Edit PDF</h3>
-                <p>Easily edit text and make changes to your PDF files</p>
+               <h3>Edit PDF</h3>
+                <p>
+                    Upload and preview your PDF documents easily.
+                </p>
+                 <input
+                    type="file"
+                    id="pdfFile"
+                    accept=".pdf,application/pdf">
+                <p id="fileName"></p>
+                <iframe
+                    id="pdfPreview"
+                    width="100%"
+                    height="400"
+                    style="display: none;">
+                </iframe>
             </div>
             <div class="feature-card">
-                <h3>Merge PDF</h3>
-                <p>Combine multiple PDF files into one document</p>
-            </div>
+               <h3>Merge PDF</h3>
+                <p>
+                    Combine multiple PDF files into one document.
+                </p>
+                <input
+                    type="file"
+                    id="mergeFiles"
+                    accept=".pdf,application/pdf"
+                    multiple>
+              </div>
             <div class="feature-card">
+
                 <h3>Split PDF</h3>
-                <p>Separate PDF pages into individual files</p>
-            </div>
-      </section>
+
+                <p>
+                    Separate PDF pages into individual files.
+                </p>
+               <input
+                    type="file"
+                    id="splitFile"
+                    accept=".pdf,application/pdf">
+                 </div>
+</section>   
       <section class="About" id="about">
            <h2>About Us</h2>
            <p>Our PDF Editor makes it easy to manage your PDF files in one place. You can edit, merge, and split PDF documents using simple and user-friendly tools. No complicated steps, just upload your file and get your work done quickly.</p>
