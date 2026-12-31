@@ -116,6 +116,59 @@ body {
 .feature-card p {
     line-height: 1.5;
 }
+
+/* PDF Upload Tools */
+
+.feature-card input[type="file"] {
+    width: 100%;
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #2a2a2a;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.feature-card input[type="file"]::file-selector-button {
+    background-color: orangered;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.feature-card input[type="file"]::file-selector-button:hover {
+    background-color: #cc3700;
+}
+
+#fileName {
+    margin-top: 15px;
+    color: lightgreen;
+    overflow-wrap: anywhere;
+}
+
+#pdfPreview {
+    margin-top: 20px;
+    border: 1px solid #555;
+    border-radius: 8px;
+    background-color: white;
+}
+
+/* Responsive PDF Preview */
+
+@media (max-width: 768px) {
+    #pdfPreview {
+        height: 300px;
+    }
+
+    .feature-card input[type="file"] {
+        font-size: 12px;
+    }
+}
+
 .about {
     padding: 50px;
     text-align: center;
