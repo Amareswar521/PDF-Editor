@@ -1,0 +1,183 @@
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    color: white;
+    min-height: 100vh;
+}
+
+.header-container {
+    background-color: #1c1c1c;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+.header-container .logo {
+    font-size: 28px;
+    color: white;
+    margin: 5px;
+}
+
+.header-container .logo span {
+    color: #e63946;
+}
+
+.header-container nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.header-container nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.header-container nav ul li a:hover {
+    color: #e63946;
+}
+
+.header-container .profile img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.main-container{
+    display: flexbox;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding: 50px;
+}
+.main-content{
+    flex: 1;
+    max-width: 500px;
+    line-height: 5x;
+}
+.main-content h1,.main-content h2{
+    padding: 10px;
+}
+.main-content p {
+    line-height: 1.6;
+    margin: 15px 0 10px 10px;
+}
+.main-content .btn {
+    display: block;
+    margin: 20px auto;
+    background-color: orangered;
+    padding: 10px;
+    border: 2px solid white;
+    border-radius: 10px;
+}
+.btn:hover{
+    background-color: white;
+    color: black;
+}
+
+.image img {
+    width: 100%;
+    max-width: 450px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+.features {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 50px;
+    text-align: center;
+}
+
+.feature-card {
+    background-color: #1c1c1c;
+    padding: 25px;
+    border-radius: 10px;
+    flex: 1;
+}
+
+.feature-card h3 {
+    color: orangered;
+    margin-bottom: 15px;
+}
+
+.feature-card p {
+    line-height: 1.5;
+}
+.about {
+    padding: 50px;
+    text-align: center;
+}
+
+.about h2 {
+    color: orangered;
+    margin-bottom: 20px;
+}
+
+.about p {
+    line-height: 1.6;
+    max-width: 800px;
+    margin: auto;
+}
+.footer {
+    background-color: #1c1c1c;
+    padding: 30px;
+    text-align: center;
+}
+
+.footer-content h3 {
+    color: orangered;
+    margin: 15px;
+}
+
+.footer-content ul {
+    list-style: none;
+}
+
+.footer-content li {
+    display: inline-block;
+    margin: 10px;
+}
+
+.footer-content a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-content a:hover {
+    color: orangered;
+}
+
+.footer-content p {
+    margin-top: 20px;
+}
+@media (max-width: 768px) {
+    .main-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .features {
+        flex-direction: column;
+    }
+
+    .header-container {
+        flex-wrap: wrap;
+        gap: 15px;
+        justify-content: center;
+    }
+
+    .image img {
+        max-width: 100%;
+    }
+}
